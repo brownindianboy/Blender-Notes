@@ -1,0 +1,5 @@
+# Blender Modelling
+
+## Modifiers
+
+### Generate Modifiers -> This basically adds more geometry to the existing mesh. Which includes like array, bevel, subdivision, etc.

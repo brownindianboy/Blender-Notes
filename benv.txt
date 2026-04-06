@@ -1,0 +1,8 @@
+# Environment Design
+
+## Few Composition Principles while blocking out your scene onto a drawing board(6x6).
+1. HL(Horizontal Line) -> Try to maintain a horizontal line between the focused object and other objects.
+2. Repetition -> The modelled objects can be used with repetition.
+3. Never Halves -> Don't have 50-50 distance anywhere in between objects.
+4. Leading Lines
+5. Group of Shapes/Value Grouping -> When placing objects, try to place the group of objects with different shapes rather than similar shapes spread across whole area.

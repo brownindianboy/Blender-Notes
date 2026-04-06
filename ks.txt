@@ -1,0 +1,74 @@
+# Keyboard Shortcuts that I use
+
+## Important Keyboard Shortcuts
+
+### View Shortcuts
+1. N Key -> Opens up the N Panel which shows view/etc.
+2. T Key -> Left side panel
+3. M Key -> To move something to a collection
+4. Z Key -> To shift between different view panels(Solid, Wireframe, Shading, Render)
+5. Shift + S -> Snap Pie Menu which contains cursor to ... and selection to ... movement.
+6. Shift + Right Click -> Will position the 3D Cursor to that point.
+7. F3/Space Bar(Changed) -> Search Menu
+8. Ctrl + Space Bar -> Collapse the right window totally
+9. Ctrl + Alt + Space Bar -> Collapse all the menus and panels and only 3D view port visible.
+10. Ctrl + Hold Middle Mouse + Move your mouse up/down -> This will give you a smooth zoom in/zoom out .
+11. Period(.) Key -> This will allow to view back into the selected object.
+12. Tilda(`) Key -> This will pan out different viewing menus. Like top, right, bottom, etc.
+13. 1,3,7 Numpad Key -> To view from Front, Right Side, Top 
+14. Ctrl + 1,3,7 Numpad Key -> To view from Back, Left Side, Bottom
+15. 5 Numpad Key -> To move in and out of orthographic view.
+16. Tab Key -> To move into different modes.
+
+### Selection Shortcuts
+1. B Key -> Box Select
+2. C Key -> Circle Select and after selection press right click or enter to get out of circle select.
+2. A Key -> Select all the objects from the viewport.
+4. Alt + A Key -> Deselects everything.
+5. Ctrl + I key -> Inverse Select. If one object is selected and we press this hotkeys then except selected object, now all the other objects will be selected.
+
+### Transformation Shortcuts
+1. G Key -> Grab the object and move around.
+2. R Key -> Rotate the object
+3. S Key -> Scale the object
+For movement/rotation/scale along particular axis/axes : Press X/Y/Z to move along those axis. If you want to exclude one axis and transform on other axes press shift + exclusion axis. Double tap any particular axis to move along object's local axis.
+
+### General Shortcuts
+1. Shift + A Key -> To add a new object into the scene.
+2. Shift + R Key -> To repeat the previous operations. Useful is many scenarios. Basically duplicate the previous commands.
+3. Shift + D Key -> To duplicate the object.
+4. X Key -> To delete a object.
+5. Ctrl + Z -> To Undo the operations.
+6. Ctrl + Shift + Z -> To redo the operations.
+7. H Key -> To hide the object.
+8. Alt + H Key -> To unhide everything.
+9. Shift + H Key -> On the selected object, after pressing these keys, we can hide everything else except the selected object.
+10. Forward(/) Key -> On the selected object, we can move to more local/focus mode on the particular object. This will allow us to only view that object. Press same key again to get back out of the focus/local view.
+11. Shift + 1/2/3/4 -> This will toggle the hiding of a whole collection.
+
+### Bool Tool Shortcuts
+1. Ctrl + -> Brush Union
+2. Ctrl - -> Brush Difference
+3. Ctrl / -> Brush Slice
+4. Ctrl ] -> Brush Intersect.
+
+### Edit Mode Shortcuts
+1. Ctrl + R Key -> Create loops.(Remeber they are created only in quads)
+2. E Key -> Extrude
+3. I Key -> Inset
+4. Double Time I Key Pressed -> If you have multiple faces selected, single press I key will create one inset for all the faces. However, if you double press it, it will create a inset for individual faces.
+5. F Key -> Fill the mesh.
+6. Ctrl + B Key -> Bevel the mesh with Champer/Fillet or Bevels.
+7. Alt + E Key -> Extrude individual faces/vertex/edges with different options. Either individual origins or extrude along normals, etc.
+8. P Key -> To open the seperate menu. If we want to sepearte something from the object, we press p key and then we can seperate it by either selection/material/loose parts.
+9. M Key -> To merge the geometry. It opens up the merge menu and we can merge on either center or by distance etc.
+10. K Key -> Knife tool. This will cut through the object.
+11. Alt + Right Click -> Select the loop edges/faces/vertices.
+12. Ctrl + Alt + Right Click -> Select the edge ring. Common edge selections.
+13. Ctrl + Plus(+) Key -> Expand the selection.
+14. Ctrl + Minus(-) Key -> Shrink the selection.
+15. L Key -> Select the linked geometry.
+16. Ctrl + P -> Set Parent To Menu. 
+17. Alt + N -> Open the Normals Panels
+18. Shift + N -> Recalculate the Normals
+19. Alt + G/R/S -> Reset the location, rotation and scale to zero. However, if you have already applied all the transformation using ctrl + a, then it won't work. Usually we apply scale, and then apply location and mostly never apply rotation.

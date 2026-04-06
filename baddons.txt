@@ -1,0 +1,16 @@
+# Blender Addons
+
+## Bool Tool
+1. Difference -> This will allow us to cut through the objects.
+2. Union -> This will allow us to join the objects.
+3. Intersect -> This will allow us to show common areas of intersecting objects.
+4. Slice -> This will allow us to slice the object.
+
+Use the tool with Brush Boolean so that you can have control over the boolean object.
+Set the cutters parented to the object. Because if the object starts moving the cutters won't move with the object unless you have applied the boolean.
+Boolean cutters when applied they are connected to the object via two connected points. Now sometimes the connected points are connected in perpendicular fashion, so applying bevel to cutter is fine until it hits the surface. However, if the connected points are connected in tangent or very far to cutter, the bevel on cutters will cause issue leading to shading issue as well.
+If you are seeing some shading issues after using bool tool, some of the common causes are: There might be custom normals data present on your object. Try to clear that. Another main issue is ordering of your modifiers. You might have bevel, then mirror or something and then boolean. So try to keep boolean on top of modifiers, because after applying boolean its easy to work with bevel and other modifiers.
+
+## 3D Print Addon
+1. Press N Key and go to addon. After that, with the selected mesh you could press check all to check the issues for your geometry. Like if it is non-manifold, intersect faces, etc. 
+2. Could try to solve the issues with the solve button, but recommended is to solve it on your own.

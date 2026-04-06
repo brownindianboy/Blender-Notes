@@ -1,0 +1,7 @@
+# Questions
+
+1. Why do we need to apply scale everytime after scaling a object ?
+2. Explain me smooth and autosmooth with face normals.
+3. Explain me: If we transform one of the object and then join it with another one(second object). Now, we seperate them by selection, does second object will get distored or cannot go back to original self ?
+
+

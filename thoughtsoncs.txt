@@ -1,0 +1,99 @@
+# Reflections through normals : It is all about surface or object that you are trying to build. So I was watching one of the tutorials on how we bevel objects and then because of less faces or normals the reflection can turn out to be false. Now why it happens ? Well, the faces or normals that are pointing towards the light, will throw out more color. However, when there are uneven faces/normals, the reflection will slightly be edge out. To avoid that, there could be multiple solutions, two of them that the guy in tutorial talked about is, we could alter the faces such that, the normals will be pointing in the same direction and not different angles. Like when beveled, change the arc of verticies and lift them up to even out with top arc of verticies. The other solution could be to add more geometry or subdivisions in the bevel such that the average reflection of light will be properly displayed. However I feel like that's wrong, I mean I don't know, it's just that the reflection will look artificial what do you think?
+
+
+# Blender Software Changes
+
+- Enable Addons
+- Press N -> View -> Clip set to .1
+- Render Menu -> Engine -> Cycles
+- Render Menu -> Render -> Samples to 256
+- Render Menu -> Light Paths -> Max Bounces -> 6, 3, 3, 4, 0, 4
+- Render Menu -> Film -> Transparent -> Turn on -> Incase we don't want HDRI to be visible but still gives effect.
+- Output Menu -> Resolution -> 2560 x 1440 px
+- Output Menu -> File Format -> tiff, color depth to 16 Bit
+
+
+# Pivot Point Menu (Top Right)
+
+- Pivot as in the point through which we want to alter the transformations of an object. For example, if we wanted to rotate a object through some different pivot point, we could set that pivot point there and then rotate it through that point.
+
+- Bounding Box Center
+- 3D Cursor -> Same here, transform through 3d cursor median point.
+- Individual Origins -> When we want to transform individual objects. For example if we had 3 cubes, and we want to rotate them individually and not through any one median point.
+- Median Point -> The transformation will happen through the object's median point. Basically through center, but not always, as we might have complex object whose median point might be different.
+- Active Element
+
+# Transform Orientation Menu (Top Right)
+
+- Global -> Transform along the global axes.
+- Local -> Transform along the local axes.
+- Normal
+- Gimbal
+- View
+- Cursor
+- Parent
+- (Create your own orientation)
+
+# Modifier Applying Process
+
+- Well, once we apply modifiers, we might try to apply them in random process. Which will alter the object in present or in future. So in those cases, either be sure when you are applying the modifier or don't apply it and keep it as it is.
+
+# Destructive vs Non Destructive Workflows
+
+- Destructive workflows in edit mode happens when we use extrude/scale/inset etc to actually touch the geometry and alter it. However Non Destructive Workflows happens when the geometry is untouched but visually we could see the changes. For example, in the modifiers, until the modifiers are applied we cannot select the changes in edit mode. Lets say you apply boolean difference modifier on the object, now if you go to edit mode you will be seeing the same non destructive object. That's the difference between both the flows. If at any point you actually want to use the destructive geometry try applying the in-place modifiers.
+
+# Manifold Geometry
+
+- Water tight mesh. Boolean works better with manifold mesh, it can also work with non-manifold mesh as well, however it can cause issues in future related to shading.
+
+# Bevels
+
+- Well, with ctrl + b, we can bevel certain edges or all the edges depending upon selection. Now, once you start bevelling, you will notice at the down certain options with bevel like P for profile, I for inner, C for clamp etc. Try these for certain effects. Now, there will be issues where when we try bevelling on edges, they might collide with each other, and that causes shading issues. To avoid that, we use the clamp option, such that the edges will not go further the collision. Now it will cause multiple edges on the collision, so use CTRL + X to dissolve the edge.
+- When adding bevels to the edges, and if you try to increase the segments, try to have even number of edges. That is more helpful when we want to reduce the geometry, it will be even out properly.
+
+# Principles of 3D Design
+1. Form/Unity
+2. Detail
+3. Scale/Proportion
+4. Adaptation
+5. Reuse/Repetition
+6. Surface Quality
+7. Balance
+8. Contrast
+9. Rhythm
+10. Emphasis
+
+# Camera Settings
+1. After clicking camera, mostly use perspective because of cinematic looks, orthographic view is mostly preffered for modelling exact figures or technical stuffs.
+2. Field of View(Focal Length) can be set to 135mm. The lower FOV is like zooming out of the image,, but it kind of gets distorted. Mostly we can avoid this, if we set FOV too high as well, it sort of zooms in. So try to vary the FOV with 45mm increment of decrement or 30mm. 
+3. Depth of Field -> It is mostly used for portraying the model like if we need to focus on something. Like in iPhone or some phone when we click and it gets focused. You can change it manually as well as per distance.
+
+# Render Settings
+1. Render Engine -> Cycles
+2. Device -> GPU(Preffered)/CPU
+3. Sampling -> Viewport -> 128 Max Samples -> Denoising On -> Start Sample with 60 ... Render -> 256 Max Samples -> Denoising On -> Default Settings
+4. Light Paths -> 6, 3, 3, 4, 0, 4 -> This can be increased with 2x, 3x, etc. However it will just affect the time to render. It basically indicates how light will reflect/refract over the surface. 
+5. Simplify -> Turn on this
+
+# Output Settings
+1. Resolution -> 2560 x 1440 pixels. -> Could turn on Render Region, which will render only the camera view and not other things on the viewport.
+2. Output -> Media Type tiff -> Color RGBA for transparent background -> Color Depth set to 16 -> Compression none
+
+# Scene Setting
+1. There are number of ways to make a scene look fabulous. If you have a model and you got a real harsh lights with very less reflection from light source or HDRI's, then lets talk about reflectors or brightening the scene.
+	- First you could update the colors of the model to more bright nature, such that, light will reflect more.
+	- Increase the strength of the HDRI in the world shader editor and could make the scene bright.
+	- Create a bright reflector(White color) in the opposite or whatever direction you want the details to be shown more, since those areas are not getting enough light source.
+	- Rotate the HDRI, which sometimes help the focus of the object.
+	- Another change would be to adjust the brightness of the background, the more rough and dark the background is, the less light will be reflected. So adjust that.
+	
+# Bloom Effect
+1. You will need to make some changes for the cycles render, in order for bloom effect to take place. Mostly you need to add glare node in the composition tab, with bloom settings.
+2. There are other ways as well, where you could use addon.
+
+# Volumetrics(Fog Effect)
+1. Well to add the fog effect on to the scene for cycles render, you will need to add a cube that covers the model and the camera. Then you need to plugin the principal volume node onto the shader editor and cut of the BSDF Node to the output.
+
+# Blockout in modelling
+1. Blockout is very important before modelling, It will help clarifying the proportions of the objects for the world or scene.
+2. Detailing is not to be applied to the blockout phase.

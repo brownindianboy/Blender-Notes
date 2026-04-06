@@ -1,0 +1,5 @@
+# Blender Modelling Process
+
+1. Blockout -> Very Important. Like defines your proportion, on how the object will look like to the world. Do not go into detailing. No details at all.
+2. Blockout Scaling -> Start applying outer cutters, not inner block cutters. Lets do that later. First, outer cutters that, helps us define on how objects are getting joined together.
+3. 

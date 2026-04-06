@@ -1,0 +1,4 @@
+# Blender Shaders
+
+## Node wrangler addon
+1. CTRL + T Key -> To add the extra settings for any node in shader editor.

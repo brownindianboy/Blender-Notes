@@ -1,0 +1,43 @@
+# Material Colors
+
+## Textures / First Colors
+
+### Scifi Stuffs / Hardsurface modelling
+🧱 PRIMARY (70%) — Main Body
+Base Color: #4A4F55
+Metallic: 0.0
+Roughness: 0.48
+
+👉 This is your main mech surface
+
+🧱 SECONDARY (20%) — Panel Separation
+Base Color: #6B7178
+Metallic: 0.0
+Roughness: 0.58
+
+👉 Slightly lighter + rougher = contrast without noise
+
+⚙️ ACCENT (10%) — Mechanical Parts
+Base Color: #2E3238
+Metallic: 0.6
+Roughness: 0.28
+
+👉 Use on:
+
+joints
+pistons
+bolts
+🦶 OPTIONAL (Feet / Ground Contact)
+Base Color: #3A3D42
+Metallic: 0.0
+Roughness: 0.7
+
+👉 Makes it feel grounded and used
+
+
+-------- Shiny Silver Color
+#C0C0C0
+Metalic: 1.0
+Roughness: 0.1-0.3(lower -> more shiny and higher -> more matte) keep .15 or alter it.
+
+
